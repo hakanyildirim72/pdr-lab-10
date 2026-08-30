@@ -1,6 +1,6 @@
 # PDR Lab — Cryptographic Access Governance
 
-[![GitHub Pages](https://github.com/Esatsy/pdr-lab-10/actions/workflows/pages.yml/badge.svg)](https://github.com/Esatsy/pdr-lab-10/actions/workflows/pages.yml)
+[![GitHub Pages](https://github.com/hakanyildirim72/pdr-lab-10/actions/workflows/pages.yml/badge.svg)](https://github.com/hakanyildirim72/pdr-lab-10/actions/workflows/pages.yml)
 ![React](https://img.shields.io/badge/React-19-149eca?logo=react&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5.9-3178c6?logo=typescript&logoColor=white)
 ![Web Crypto API](https://img.shields.io/badge/Web%20Crypto-AES--GCM%20%2B%20RSA--OAEP-16785a)
@@ -11,7 +11,7 @@ The laboratory implements two distinct cryptographic access paths from the paper
 
 ## Live demo
 
-[Launch PDR Lab on GitHub Pages](https://esatsy.github.io/pdr-lab-10/)
+[Launch PDR Lab on GitHub Pages](https://hakanyildirim72.github.io/pdr-lab-10/)
 
 ![PDR Lab interface preview](./public/og.png)
 
@@ -105,7 +105,7 @@ After a successful decision, only the private key belonging to the selected acce
 Requirements: Node.js `22.13.0` or later and npm.
 
 ```bash
-git clone https://github.com/Esatsy/pdr-lab-10.git
+git clone https://github.com/hakanyildirim72/pdr-lab-10.git
 cd pdr-lab-10
 npm ci
 npm run dev
@@ -146,4 +146,4 @@ PDR Lab; kişisel veri kayıtlarına erişimin kimlik, hak sahipliği, yasal yet
 
 Laboratuvar; kişisel ve yasal erişim için iki ayrı RSA-OAEP anahtar yolu, AES-GCM ile şifrelenmiş sentetik kayıtlar, alan düzeyinde veri küçültme, açıklanabilir kararlar, zincirlenmiş denetim kayıtları ve sekiz doğrulama senaryosu içerir. Arayüz varsayılan olarak İngilizce açılır; `EN / TR` seçicisinden Türkçeye geçilebilir.
 
-[Canlı uygulamayı açın](https://esatsy.github.io/pdr-lab-10/)
+[Canlı uygulamayı açın](https://hakanyildirim72.github.io/pdr-lab-10/)

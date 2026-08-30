@@ -611,7 +611,7 @@ export default function Home() {
             </Badge>
             <a
               className="source-link"
-              href="https://github.com/Esatsy/pdr-lab-10"
+              href="https://github.com/hakanyildirim72/pdr-lab-10"
               target="_blank"
               rel="noreferrer"
               aria-label={l('GitHub üzerinde kaynak kodu görüntüle', 'View source code on GitHub')}
